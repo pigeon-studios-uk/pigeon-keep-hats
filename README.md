@@ -14,6 +14,7 @@
 
   <p>
     <a href="https://github.com/pigeon-studios-uk/pigeon-keep-hats/releases/latest"><strong>Download</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/pigeon-keep-hats/">Website</a> ·
     <a href="#installation">Install</a> ·
     <a href="#configuration">Configure</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
